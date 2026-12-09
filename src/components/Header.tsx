@@ -54,6 +54,11 @@ const NAV_ITEMS: NavItem[] = [
     ],
   },
   {
+    label: "Detty December",
+    href: "/detty-december",
+    badge: "New",
+  },
+  {
     label: "Company",
     children: [
       { href: "/careers", label: "Careers" },

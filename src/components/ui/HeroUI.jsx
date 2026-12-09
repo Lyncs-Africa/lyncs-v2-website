@@ -9,10 +9,10 @@ export const Tabs = ({
   selectedKey,
   onSelectionChange,
   children,
-  className,
+  className = "",
   size = "lg",
   radius = "full",
-  "aria-label": ariaLabel,
+  "aria-label": ariaLabel = "Tabs",
 }) => {
   const tabs = React.Children.toArray(children).filter(Boolean);
 
@@ -54,7 +54,12 @@ export const Tabs = ({
   );
 };
 
-export const Tab = ({ title, children, id, value }) => {
+export const Tab = ({
+  title,
+  children = /** @type {any} */ (null),
+  id = /** @type {any} */ (undefined),
+  value = /** @type {any} */ (undefined),
+}) => {
   return null;
 };
 
@@ -168,9 +173,9 @@ export const Button = ({
   size = "md",
   isLoading = false,
   isDisabled = false,
-  onPress,
-  onClick,
-  className,
+  onPress = /** @type {any} */ (undefined),
+  onClick = /** @type {any} */ (undefined),
+  className = "",
   type = "button",
   ...props
 }) => {
